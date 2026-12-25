@@ -19,10 +19,6 @@
   <a href="https://terminal.cefiro.io">Terminal</a>
   ·
   <a href="https://gpu-manager.cefiro.io">GPU Manager</a>
-  ·
-  <a href="https://storage.cefiro.io/docs">Docs</a>
-  ·
-  <a href="https://github.com/Cefiro-Labs/.github/blob/main/SECURITY.md">Security</a>
 </p>
 
 <p align="center">
