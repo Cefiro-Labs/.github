@@ -51,7 +51,7 @@
       <p>Monitor cluster health, manage pools and troubleshoot Rook/Ceph across your Kubernetes clusters.</p>
       <p>
         <a href="https://storage.cefiro.io">Website</a> ·
-        <a href="https://github.com/Cefiro-Labs/cefiro-storage-agent">Agent</a> ·
+        <a href="https://github.com/Cefiro-Labs/cefiro-storage-agent">Agent Source</a> ·
         <a href="https://storage.cefiro.io/docs">Docs</a>
       </p>
     </td>
@@ -74,7 +74,7 @@
       <p>
         <a href="https://terminal.cefiro.io">Website</a> ·
         <a href="https://github.com/Cefiro-Labs/cefiro-terminal">Source</a> ·
-        <a href="https://github.com/Cefiro-Labs/cefiro-terminal/releases/latest">Download</a>
+        <a href="https://github.com/Cefiro-Labs/cefiro-terminal/releases/latest">Releases</a>
       </p>
     </td>
     <td width="33%" valign="top">
@@ -116,15 +116,3 @@ We also maintain infrastructure providers for [Sidero Omni](https://www.siderola
 
 - **[omni-infra-provider-truenas](https://github.com/Cefiro-Labs/omni-infra-provider-truenas)** — TrueNAS SCALE provider that automatically provisions Talos Linux VMs via JSON-RPC 2.0 (`Go` · `MIT`)
 - **[omni-infra-provider-proxmox](https://github.com/Cefiro-Labs/omni-infra-provider-proxmox)** — Proxmox VE infrastructure provider for Omni (`Go` · `MPL-2.0`)
-
-## How we build
-
-|  |  |
-|---|---|
-| **Auditable** | Our in-cluster agent, terminal client and GPU tooling are open source under Apache 2.0, so you can inspect every permission, command and wire message before running them. |
-| **Safe by default** | Outbound TLS with zero inbound ports, read-only discovery first, and explicit previews of what changes and how to undo it before touching hardware or clusters. |
-| **Native and self-contained** | Built in Rust and Go on top of standard Kubernetes, Ceph, Docker and macOS primitives — no unnecessary lock-in. |
-
-## Security
-
-To report a security vulnerability in any Cefiro Labs project, please email **[security@cefiro.io](mailto:security@cefiro.io)** instead of opening a public issue. See our [Security Policy](https://github.com/Cefiro-Labs/.github/blob/main/SECURITY.md) for reporting guidelines and response expectations.
