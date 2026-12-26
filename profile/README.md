@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/mark-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/mark-light.svg">
-    <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/mark-light.svg" alt="Cefiro Labs logo" width="84" height="84">
+    <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/mark-light.svg" alt="Cefiro Labs logo" width="96" height="96">
   </picture>
   <br>Cefiro Labs
 </h1>
@@ -11,7 +11,15 @@
   <strong>From your shell to your infrastructure.</strong>
   <br />
   Open tools for Ceph storage on Kubernetes, remote connections on macOS, and Intel Arc Pro GPUs on Linux.
-  <br /><br />
+</p>
+
+<p align="center">
+  <a href="https://cefiro.io"><img src="https://img.shields.io/badge/Website-cefiro.io-18181B?style=flat&logo=safari&logoColor=white" alt="Website cefiro.io"></a>
+  <a href="https://storage.cefiro.io/docs"><img src="https://img.shields.io/badge/Docs-storage.cefiro.io-2563EB?style=flat&logo=readthedocs&logoColor=white" alt="Documentation"></a>
+  <a href="https://github.com/Cefiro-Labs?q=&type=source"><img src="https://img.shields.io/badge/Open%20Source-Apache--2.0-0F766E?style=flat&logo=opensourceinitiative&logoColor=white" alt="Open Source Apache-2.0"></a>
+</p>
+
+<p align="center">
   <a href="https://cefiro.io">Website</a>
   ·
   <a href="https://storage.cefiro.io">Storage</a>
@@ -19,6 +27,8 @@
   <a href="https://terminal.cefiro.io">Terminal</a>
   ·
   <a href="https://gpu-manager.cefiro.io">GPU Manager</a>
+  ·
+  <a href="https://storage.cefiro.io/docs">Docs</a>
 </p>
 
 <p align="center">
@@ -100,15 +110,17 @@
 
 ## Open source
 
-| Project | Description | Stack | License |
-|---|---|---|---|
-| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/terminal-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-terminal](https://github.com/Cefiro-Labs/cefiro-terminal)** | Native macOS terminal for SSH, SFTP, RDP/VNC, Proxmox, TrueNAS and isolated VPNs | Rust · macOS | Apache-2.0 |
-| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/gpu-manager-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-gpu-manager](https://github.com/Cefiro-Labs/cefiro-gpu-manager)** | Firmware, SR-IOV partitions and monitoring for Intel Arc Pro B50, B60 and B70 on Linux | Go · Svelte | Apache-2.0 |
-| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/agent-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-storage-agent](https://github.com/Cefiro-Labs/cefiro-storage-agent)** | In-cluster Kubernetes and Rook/Ceph monitoring and operations agent for [Cefiro Storage](https://storage.cefiro.io/agent) | Go · Helm | Apache-2.0 |
+| Project | Description | Stack | Release | License |
+|---|---|---|---|---|
+| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/terminal-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-terminal](https://github.com/Cefiro-Labs/cefiro-terminal)** | Native macOS terminal for SSH, SFTP, RDP/VNC, Proxmox, TrueNAS and isolated VPNs | Rust · macOS | [![Release](https://img.shields.io/github/v/release/Cefiro-Labs/cefiro-terminal?style=flat&label=&color=2563EB)](https://github.com/Cefiro-Labs/cefiro-terminal/releases/latest) | Apache-2.0 |
+| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/gpu-manager-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-gpu-manager](https://github.com/Cefiro-Labs/cefiro-gpu-manager)** | Firmware, SR-IOV partitions and monitoring for Intel Arc Pro B50, B60 and B70 on Linux | Go · Svelte | [![Release](https://img.shields.io/github/v/release/Cefiro-Labs/cefiro-gpu-manager?style=flat&label=&color=2563EB)](https://github.com/Cefiro-Labs/cefiro-gpu-manager/releases/latest) | Apache-2.0 |
+| <img src="https://raw.githubusercontent.com/Cefiro-Labs/.github/main/profile/assets/agent-mark.svg" alt="" width="18" height="18" align="top">&nbsp;&nbsp;**[cefiro-storage-agent](https://github.com/Cefiro-Labs/cefiro-storage-agent)** | In-cluster Kubernetes and Rook/Ceph monitoring and operations agent for [Cefiro Storage](https://storage.cefiro.io/agent) | Go · Helm | [![Release](https://img.shields.io/github/v/release/Cefiro-Labs/cefiro-storage-agent?style=flat&label=&color=2563EB)](https://github.com/Cefiro-Labs/cefiro-storage-agent/releases/latest) | Apache-2.0 |
 
 ### Infrastructure providers
 
-We also maintain infrastructure providers for [Sidero Omni](https://www.siderolabs.com/platform/omni/):
+We also maintain extended infrastructure providers for [Sidero Omni](https://www.siderolabs.com/platform/omni/):
 
-- **[omni-infra-provider-truenas](https://github.com/Cefiro-Labs/omni-infra-provider-truenas)** — TrueNAS SCALE provider that automatically provisions Talos Linux VMs via JSON-RPC 2.0 (`Go` · `MIT`)
-- **[omni-infra-provider-proxmox](https://github.com/Cefiro-Labs/omni-infra-provider-proxmox)** — Proxmox VE infrastructure provider for Omni (`Go` · `MPL-2.0`)
+| Project | Description | Stack | Release | License |
+|---|---|---|---|---|
+| **[omni-infra-provider-truenas](https://github.com/Cefiro-Labs/omni-infra-provider-truenas)** | TrueNAS SCALE provider that automatically provisions Talos Linux VMs via JSON-RPC 2.0 | Go · ZFS | [![Release](https://img.shields.io/github/v/release/Cefiro-Labs/omni-infra-provider-truenas?style=flat&label=&color=2563EB)](https://github.com/Cefiro-Labs/omni-infra-provider-truenas/releases/latest) | MIT |
+| **[omni-infra-provider-proxmox](https://github.com/Cefiro-Labs/omni-infra-provider-proxmox)** | Extended Proxmox VE infrastructure provider for Omni with rollouts, HA and static IP pools | Go · Helm | [![Release](https://img.shields.io/github/v/release/Cefiro-Labs/omni-infra-provider-proxmox?style=flat&label=&color=2563EB)](https://github.com/Cefiro-Labs/omni-infra-provider-proxmox/releases/latest) | MPL-2.0 |
